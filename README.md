@@ -1,14 +1,16 @@
 <h1 align="center">Estudos de Python</h1>
 
-<p align="center">30 programas de terminal, incluindo quatro revisões que tratam entradas inesperadas.</p>
+<p align="center">📚 <strong>Estudos em andamento</strong></p>
 
-<p align="center"><a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="exercicios">Exercícios</a> &nbsp;·&nbsp; <a href="desafios">Desafios</a> &nbsp;·&nbsp; <a href="versoes_melhoradas">Revisões</a> &nbsp;·&nbsp; <a href="anotacoes">Anotações</a> &nbsp;·&nbsp; <a href="VERIFICACAO.md">Verificação</a></p>
+Reuni 30 programas de terminal para praticar lógica, cálculos e manipulação de texto. Voltei a quatro exercícios para comparar a solução original com uma versão que trata entradas inesperadas.
 
 <p align="center"><code>Python 3</code> &nbsp; <code>unittest</code> &nbsp; <code>Biblioteca padrão</code></p>
 
+<p align="center"><a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="exercicios">Exercícios</a> &nbsp;·&nbsp; <a href="desafios">Desafios</a> &nbsp;·&nbsp; <a href="versoes_melhoradas">Revisões</a> &nbsp;·&nbsp; <a href="anotacoes">Anotações</a> &nbsp;·&nbsp; <a href="VERIFICACAO.md">Resultados</a></p>
+
 ## Experimente o sorteio
 
-Como preservar o nome composto “Ana Maria” no sorteio? A [primeira versão](desafios/019_sorteio_de_nome.py) separa o texto por espaços. Na [revisão](versoes_melhoradas/03_sorteio_com_lista_validada.py), cada vírgula separa uma pessoa e os campos vazios são descartados.
+A [primeira versão](desafios/019_sorteio_de_nome.py) separa o texto por espaços. Na [revisão](versoes_melhoradas/03_sorteio_com_lista_validada.py), cada vírgula separa uma pessoa e os campos vazios são descartados.
 
 Com Python 3, na raiz do repositório, rode o programa e digite `, Ana Maria,` quando ele solicitar os nomes.
 
@@ -25,7 +27,7 @@ O nome sorteado foi Ana Maria.
 
 No Windows, use `py` se o comando `python` não estiver disponível. Todos os programas usam a biblioteca padrão.
 
-## Testar a correção
+## Resultados e testes
 
 ```sh
 python -m unittest discover -s tests -v
@@ -136,16 +138,10 @@ As revisões exploram condições e validação de entradas. Compare cada arquiv
 
 </details>
 
-## Próximos desafios
+## Estudos em andamento
 
-- [x] Repetir os dois casos do sorteio após a correção.
-- [ ] Comparar entradas vazias, zero e texto em uma função de validação.
-- [ ] Ler uma tabela CSV de sensores, calcular a média por sensor e documentar como tratar campos vazios.
+Estou aprofundando o estudo de funções e validação de entradas. Um exemplo de aplicação é distinguir campos vazios, zeros e texto ao calcular a média das leituras de um sensor em um arquivo CSV.
 
 ## Observações
 
 A taxa fixa de 5,50 é uma escolha didática. O sorteio original separa os nomes por espaços. A revisão separa os nomes por vírgulas e descarta espaços nas extremidades e entradas vazias. O áudio de um exercício com Pygame ficou fora do projeto porque os direitos de distribuição não foram confirmados.
-
----
-
-<p align="center"><a href="https://github.com/ViniciusCavassani">Vinicius Cavassani</a> &nbsp;·&nbsp; <a href="https://github.com/ViniciusCavassani/Projects">Aplicação em sensores</a> &nbsp;·&nbsp; <a href="https://github.com/ViniciusCavassani/estudos-python/issues/new">Abrir issue</a></p>
