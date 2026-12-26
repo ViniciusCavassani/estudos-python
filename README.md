@@ -1,10 +1,39 @@
-# Estudos de Python
+<h1 align="center">Estudos de Python</h1>
 
-[English](README.en.md) · [Registro dos testes](VERIFICACAO.md)
+<p align="center">30 programas de terminal, incluindo quatro revisões que tratam entradas inesperadas.</p>
 
-Reuni 30 programas de terminal para acompanhar meus estudos. Comecei com entradas, tipos e contas simples. Depois voltei a quatro exercícios para explorar o que acontece quando um valor foge do esperado.
+<p align="center"><a href="README.en.md">English</a> &nbsp;·&nbsp; <a href="exercicios">Exercícios</a> &nbsp;·&nbsp; <a href="desafios">Desafios</a> &nbsp;·&nbsp; <a href="versoes_melhoradas">Revisões</a> &nbsp;·&nbsp; <a href="anotacoes">Anotações</a> &nbsp;·&nbsp; <a href="VERIFICACAO.md">Verificação</a></p>
 
-## Por onde começar
+<p align="center"><code>Python 3</code> &nbsp; <code>unittest</code> &nbsp; <code>Biblioteca padrão</code></p>
+
+## Experimente o sorteio
+
+Como preservar o nome composto “Ana Maria” no sorteio? A [primeira versão](desafios/019_sorteio_de_nome.py) separa o texto por espaços. Na [revisão](versoes_melhoradas/03_sorteio_com_lista_validada.py), cada vírgula separa uma pessoa e os campos vazios são descartados.
+
+Com Python 3, na raiz do repositório, rode o programa e digite `, Ana Maria,` quando ele solicitar os nomes.
+
+```sh
+python versoes_melhoradas/03_sorteio_com_lista_validada.py
+```
+
+```text
+Digite os nomes separados por vírgulas: , Ana Maria,
+O nome sorteado foi Ana Maria.
+```
+
+![As vírgulas produzem três campos. Depois da limpeza, resta apenas Ana Maria.](assets/nomes.svg)
+
+No Windows, use `py` se o comando `python` não estiver disponível. Todos os programas usam a biblioteca padrão.
+
+## Testar a correção
+
+```sh
+python -m unittest discover -s tests -v
+```
+
+Os [três testes do sorteio](tests/test_sorteio.py) conferem listas vazias, nomes compostos e campos misturados. A [verificação dos 30 programas](VERIFICACAO.md) foi feita separadamente com Python 3.12.16. Passaram **34 de 34 casos** após a [correção do erro de nome](https://github.com/ViniciusCavassani/estudos-python/pull/3).
+
+## Compare as quatro revisões
 
 | Pergunta | Primeira versão | Revisão |
 | --- | --- | --- |
@@ -13,25 +42,8 @@ Reuni 30 programas de terminal para acompanhar meus estudos. Comecei com entrada
 | Como preservar nomes compostos? | [Sorteio](desafios/019_sorteio_de_nome.py) | [Entrada por vírgulas](versoes_melhoradas/03_sorteio_com_lista_validada.py) |
 | Como conferir uma taxa informada pelo usuário? | [Taxa fixa](desafios/010_conversao_de_moeda.py) | [Taxa variável](versoes_melhoradas/04_conversao_com_taxa_informada.py) |
 
-> **Resultado da verificação.** 34 de 34 casos passaram em Python 3.12.16 após a correção do sorteio. Veja o [relato original](https://github.com/ViniciusCavassani/estudos-python/issues/1).
-
-## Como executar
-
-É necessário ter Python 3 instalado. No terminal, entre na pasta do repositório e execute um arquivo, a partir da raiz.
-
-```bash
-python exercicios/operacoes/02_operacoes_aritmeticas.py
-```
-
-No Windows, também pode ser necessário usar `py` no lugar de `python`.
-
-```bash
-py desafios/003_soma.py
-```
-
-Os programas são independentes; execute um arquivo por vez. Os exemplos deste repositório usam a biblioteca padrão do Python e não exigem instalação de pacotes externos.
-
-## Exemplos de uso
+<details>
+<summary>Ver mais três exemplos de terminal</summary>
 
 Nos programas de terminal, digite os valores depois de cada pergunta.
 
@@ -58,10 +70,10 @@ Digite o valor do cateto adjacente: 4
 A hipotenusa calculada é 5.00.
 ```
 
+</details>
+
 <details>
 <summary>Catálogo completo dos exercícios e das anotações</summary>
-
-## Conteúdo
 
 ### Primeiros passos
 
@@ -133,3 +145,7 @@ As revisões exploram condições e validação de entradas. Compare cada arquiv
 ## Observações
 
 A taxa fixa de 5,50 é uma escolha didática. O sorteio original separa os nomes por espaços. A revisão separa os nomes por vírgulas e descarta espaços nas extremidades e entradas vazias. O áudio de um exercício com Pygame ficou fora do projeto porque os direitos de distribuição não foram confirmados.
+
+---
+
+<p align="center"><a href="https://github.com/ViniciusCavassani">Vinicius Cavassani</a> &nbsp;·&nbsp; <a href="https://github.com/ViniciusCavassani/Projects">Aplicação em sensores</a> &nbsp;·&nbsp; <a href="https://github.com/ViniciusCavassani/estudos-python/issues/new">Abrir issue</a></p>
