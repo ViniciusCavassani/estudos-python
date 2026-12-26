@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 250" width="1080" height="250" role="img" aria-labelledby="title desc">
+<title id="title">Python • split → strip → list</title><desc id="desc">Example showing how the input is cleaned before random.choice.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#233e54"/></pattern></defs>
+<rect x="0" y="0" width="1080" height="250" rx="20" fill="#0d1b2c" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1080" height="250" rx="20" fill="url(#grid)" stroke="none" stroke-width="2"/>
+<rect x="35" y="46" width="262" height="158" rx="16" fill="#11273a" stroke="#30495e" stroke-width="2"/>
+<circle cx="59" cy="75" r="5" fill="#82bfff" stroke="none" stroke-width="2"/>
+<text x="79" y="82" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="21" font-weight="600" letter-spacing="0" fill="#82bfff" text-anchor="start">input()</text>
+<path d="M53 105 h226" stroke="#334c63" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166.0" y="166" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="22" font-weight="500" letter-spacing="0" fill="#f4f9ff" text-anchor="middle">&quot;, Ana Maria,&quot;</text>
+<rect x="376" y="46" width="340" height="158" rx="16" fill="#11273a" stroke="#30495e" stroke-width="2"/>
+<circle cx="400" cy="75" r="5" fill="#afc7dc" stroke="none" stroke-width="2"/>
+<text x="420" y="82" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="21" font-weight="600" letter-spacing="0" fill="#afc7dc" text-anchor="start">split(&#x27;,&#x27;)</text>
+<path d="M394 105 h304" stroke="#334c63" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="546.0" y="166" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="21" font-weight="500" letter-spacing="0" fill="#f4f9ff" text-anchor="middle">[&#x27;&#x27;, &#x27; Ana Maria&#x27;, &#x27;&#x27;]</text>
+<rect x="795" y="46" width="249" height="158" rx="16" fill="#11273a" stroke="#30495e" stroke-width="2"/>
+<circle cx="819" cy="75" r="5" fill="#59efcf" stroke="none" stroke-width="2"/>
+<text x="839" y="82" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="21" font-weight="600" letter-spacing="0" fill="#59efcf" text-anchor="start">strip() + if</text>
+<path d="M813 105 h213" stroke="#334c63" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="919.5" y="166" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="22" font-weight="500" letter-spacing="0" fill="#f4f9ff" text-anchor="middle">[&#x27;Ana Maria&#x27;]</text>
+<path d="M316 125 H357 m-9 -8 l9 8 -9 8" stroke="#ffc56f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M735 125 H776 m-9 -8 l9 8 -9 8" stroke="#ffc56f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
