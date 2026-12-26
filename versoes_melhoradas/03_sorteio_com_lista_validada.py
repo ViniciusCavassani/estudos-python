@@ -1,7 +1,7 @@
 import random
 
 entrada = input('Digite os nomes separados por vírgulas: ')
-omes = []
+nomes = []
 
 for nome in entrada.split(','):
     nome = nome.strip()

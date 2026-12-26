@@ -22,6 +22,6 @@ On Windows, the Python launcher may be available as `py`.
 
 ## Verification
 
-In Python 3.12.16, 32 of 34 example cases passed. The [revised name picker](versoes_melhoradas/03_sorteio_com_lista_validada.py) raises a NameError with both blank entries and a valid name. The [issue](https://github.com/ViniciusCavassani/estudos-python/issues/1) records the reproduction steps. The checks cover sample inputs only.
+All 34 sample cases passed with Python 3.12.16 after the [name picker](versoes_melhoradas/03_sorteio_com_lista_validada.py) fix. [Issue #1](https://github.com/ViniciusCavassani/estudos-python/issues/1) records the original failure. Run the regression tests from the repository root with `python -m unittest discover -s tests -v`. They cover empty lists, compound names and mixed entries.
 
 Next I plan to practice reusable functions and handling missing values in sensor data.
