@@ -1,10 +1,12 @@
 <h1 align="center">Python exercises</h1>
 
-<p align="center">30 command-line programs, including four revisions that handle unexpected input.</p>
+<p align="center">📚 <strong>Ongoing studies</strong></p>
 
-<p align="center"><a href="README.md">Português</a> &nbsp;·&nbsp; <a href="exercicios">Exercises</a> &nbsp;·&nbsp; <a href="desafios">Challenges</a> &nbsp;·&nbsp; <a href="versoes_melhoradas">Revisions</a> &nbsp;·&nbsp; <a href="anotacoes">Notes</a> &nbsp;·&nbsp; <a href="VERIFICACAO.md">Test record</a></p>
+I wrote 30 command-line programs to practice programming logic, arithmetic and string handling. I revisited four exercises to compare the original solutions with versions that handle unexpected input.
 
 <p align="center"><code>Python 3</code> &nbsp; <code>unittest</code> &nbsp; <code>Standard library</code></p>
+
+<p align="center"><a href="README.md">Português</a> &nbsp;·&nbsp; <a href="exercicios">Exercises</a> &nbsp;·&nbsp; <a href="desafios">Challenges</a> &nbsp;·&nbsp; <a href="versoes_melhoradas">Revisions</a> &nbsp;·&nbsp; <a href="anotacoes">Notes</a> &nbsp;·&nbsp; <a href="VERIFICACAO.md">Results</a></p>
 
 ## Try the name picker
 
@@ -25,7 +27,7 @@ O nome sorteado foi Ana Maria.
 
 On Windows, try `py` if `python` is unavailable. The exercises use the standard library.
 
-## Run the regression tests
+## Results and tests
 
 ```sh
 python -m unittest discover -s tests -v
@@ -49,8 +51,6 @@ On Windows, the Python launcher may be available as `py`.
 - [Numbered challenges](desafios) · [Study notes in Portuguese](anotacoes)
 - [Revised versions](versoes_melhoradas) covering division, square roots, name selection and user-supplied conversion rates.
 
-Next I plan to practice reusable functions and handling missing values in sensor data.
+## Ongoing practice
 
----
-
-<p align="center"><a href="https://github.com/ViniciusCavassani">Vinicius Cavassani</a> &nbsp;·&nbsp; <a href="https://github.com/ViniciusCavassani/Projects/blob/main/README.en.md">Sensor example</a> &nbsp;·&nbsp; <a href="https://github.com/ViniciusCavassani/estudos-python/issues/new">Open an issue</a></p>
+I’m studying reusable functions and input validation. A practical example is distinguishing missing fields, zeros and text when averaging sensor readings from a CSV file.
