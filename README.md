@@ -13,7 +13,7 @@ Reuni 30 programas de terminal para acompanhar meus estudos. Comecei com entrada
 | Como preservar nomes compostos? | [Sorteio](desafios/019_sorteio_de_nome.py) | [Entrada por vírgulas](versoes_melhoradas/03_sorteio_com_lista_validada.py) |
 | Como conferir uma taxa informada pelo usuário? | [Taxa fixa](desafios/010_conversao_de_moeda.py) | [Taxa variável](versoes_melhoradas/04_conversao_com_taxa_informada.py) |
 
-> **Resultado da verificação.** 32 de 34 casos passaram em Python 3.12.16. Os dois casos com falha pertencem ao mesmo programa de sorteio. Veja a [issue de reprodução](https://github.com/ViniciusCavassani/estudos-python/issues/1).
+> **Resultado da verificação.** 34 de 34 casos passaram em Python 3.12.16 após a correção do sorteio. Veja o [relato original](https://github.com/ViniciusCavassani/estudos-python/issues/1).
 
 ## Como executar
 
@@ -112,7 +112,7 @@ As revisões exploram condições e validação de entradas. Compare cada arquiv
 |---|---|
 | [`01_operacoes_com_divisor_zero.py`](versoes_melhoradas/01_operacoes_com_divisor_zero.py) | Evita calcular divisões quando o segundo valor é zero |
 | [`02_raiz_com_validacao.py`](versoes_melhoradas/02_raiz_com_validacao.py) | Informa quando a entrada é negativa |
-| [`03_sorteio_com_lista_validada.py`](versoes_melhoradas/03_sorteio_com_lista_validada.py) | Tenta filtrar entradas vazias. [Falha conhecida](https://github.com/ViniciusCavassani/estudos-python/issues/1) |
+| [`03_sorteio_com_lista_validada.py`](versoes_melhoradas/03_sorteio_com_lista_validada.py) | Ignora nomes vazios e preserva nomes compostos |
 | [`04_conversao_com_taxa_informada.py`](versoes_melhoradas/04_conversao_com_taxa_informada.py) | Solicita a taxa usada no cálculo em vez de fixá-la no código |
 
 ### Anotações
@@ -126,10 +126,10 @@ As revisões exploram condições e validação de entradas. Compare cada arquiv
 
 ## Próximos desafios
 
-- [ ] Repetir os dois casos do sorteio após a correção.
+- [x] Repetir os dois casos do sorteio após a correção.
 - [ ] Comparar entradas vazias, zero e texto em uma função de validação.
 - [ ] Ler uma tabela CSV de sensores, calcular a média por sensor e documentar como tratar campos vazios.
 
 ## Observações
 
-A taxa fixa de 5,50 é uma escolha didática. O sorteio original separa os nomes por espaços. A revisão usa vírgulas para permitir nomes compostos, mas ainda falha ao acessar a lista. O áudio de um exercício com Pygame ficou fora do projeto porque os direitos de distribuição não foram confirmados.
+A taxa fixa de 5,50 é uma escolha didática. O sorteio original separa os nomes por espaços. A revisão separa os nomes por vírgulas e descarta espaços nas extremidades e entradas vazias. O áudio de um exercício com Pygame ficou fora do projeto porque os direitos de distribuição não foram confirmados.
